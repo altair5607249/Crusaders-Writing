@@ -18,7 +18,7 @@ Veryn points into the sky. “Forgive me if I lack the proper perspective, but�
 
 “...I fear there are limits to what these human brains can comprehend.”
 
-“Excellent, because I can barely understand my own assertions,” Polarys snickers. “These details about humanity, especially their corporeal limitations, will inspire them to reach what they cannot with them in tow.”
+“Excellent, because I can barely understand my own assertions,” Polarys snickers. “These details about humanity, especially their corporeal limitations, will inspire them to reach for what they cannot with such limitations in tow.”
 
 “Oh, stop reveling in your machinations. We’ve gone over each of them in excruciating detail.”
 
