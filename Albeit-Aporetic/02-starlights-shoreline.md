@@ -14,7 +14,7 @@ She settles back into a stride as her breath softens, pressing on through Rockef
 
 *Ever since the late nineteenth century, I’ve dreamt of trying my hand in modern architecture…*
 
-Down the street, she can see the Hylic Partners’ second headquarters, watching over the insomniac city. Thousands of undead process in and out of the skyscraper, until one glances at her and freezes in place, trumpeting, “It’s the boss\!”
+Down the street and turning to her right, she can see the Hylic Partners’ second headquarters, watching over the insomniac city. Thousands of corporate zombies process in and out of the skyscraper, until one glances at her and freezes in place, trumpeting, “It’s the boss\!”
 
 The horde erupts into silence, standing at attention to the Alchemist. Two concierges, Rae and Les, jolt from their desk in tandem with everyone else.
 
@@ -28,7 +28,7 @@ Rae gives a thumbs up, hoisting Les over her shoulders. “If you fart on my fac
 
 “…Hold on, there’s like half of New York City behind her\!”
 
-Paparazzi and the public gather as a mess of flesh and blood, burying the gravel and concrete. Security guards sprint from their stations to form a phalanx, cutting the crowd off from the Alchemist. 
+Paparazzi and the public gather as a mess of flesh and blood, burying the gravel and stone. Security guards sprint from their stations to form a phalanx, cutting the crowd off from the Alchemist. 
 
 *That pillar of creation is what years of Conceptual and Schematic Design have led up to; these sycophants are what decades of building rapport molded; the Alchemist is what centuries of living have likened me to.* 
 
@@ -42,7 +42,7 @@ The Alchemist’s red carpet rolls from the entrance, past the front desk, and t
 
 He coughs, clearing the phlegm from his throat and kissing his gilded microphone. “Your executives say you came to America only to expand Hylic Partners, though many believe there to be a grander reason. Is today the day you will kill our suspicions?”
 
-She gently shakes her head, taking a second step into the elevator. As she presses a button labeled “26”  and waits for the cab doors to close, her face avulses from the headwear hiding it, and two rubies shine from her eyes to silence the sea of stones.
+She gently shakes her head, taking a second step into the elevator. As she presses a button labeled “26”  and waits for the cab doors to close, her face emerges from the headwear hiding it, and two rubies shine from her eyes to silence the sea of stones.
 
 “Be careful, Mr. De Souza,” she warns, wagging her index finger. “You’re out of line.”
 
@@ -54,7 +54,7 @@ The outside world turns soundless as the doors slide shut. Only the hum of the e
 
 A sudden silhouette blurs past her view of the city. She dashes to the window, peeking down to get a second look at the silhouette. From the elevator, she stares as an adult man crashes into the concrete, the sound making her and every passerby jump.
 
-The man manages to pull himself up seconds later, to which her heart trips over itself. “Did one escape?”
+The man manages to pull himself up seconds later, to which her heart trips over itself the same way the dead man walking is. “Did one escape?”
 
 Ding\! An elevator bell chimes in, inviting her silence. Two men with lab coats and folded arms stand outside, beyond the steel doors. One of the men, Dr. Connor Ceit, speaks without turning his head, “Ms. Kadim, the next set of candidates are waiting for their operations. Shall we start?”
 
@@ -74,7 +74,7 @@ Mr. De Souza sits squarely on the pavement, legs crossed and equipment on his la
 
 “Yes?” The reporter turns around, facing away from Hylic Partners’ headquarters. “Daleth\! My goodness, it’s been weeks. Where have you been?”
 
-Daleth sighs, producing a map filled with red circles from his pocket. “Traveling abroad for inspiration, but I’ve been feeling really tired lately.”
+Daleth sighs, producing a sketchbook page filled with red circles and labeled rectangles from his pocket. “Traveling abroad for inspiration, but I’ve been feeling really tired lately.”
 
 “How come? You’re usually so full of energy\!”
 
