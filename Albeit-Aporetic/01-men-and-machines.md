@@ -44,11 +44,11 @@ When the elevator bell dings and doors slide open, hundreds of suited men and wo
 
 He shifts his weight towards the window, plopping his forehead on the glass. *Is my vision getting worse, or are the stars playing hide and seek in the pollution?*
 
-The ding of the bell cuts the man’s internal dialogue short. He surges ahead, sailing up the flights of stairs adjacent to the elevator. On the way up, he encounters three pairs of titanium doors. Each blocks a new floor; however, his ID escorts him past them.
+The ding of the bell cuts the man’s internal dialogue short. He surges ahead, sailing up the flights of stairs adjacent to the elevator. On the way up, he encounters four pairs of titanium doors. Each blocks a new floor; however, his ID escorts him past them.
 
-Behind the last set of doors is the roof, which greets Veryn with a sudden, chilling gust of wind. His body broaches to the wind by an inch, then rights itself. The teeth in his mouth start to dance with their own agenda, and his legs nearly fold to follow suit.
+Behind the last set of doors is the roof, which greets Veryn with a sudden, chilling gust of wind. His body broaches to the wind by an inch, then rights itself. The teeth in his mouth start to dance through their own routine, and his legs nearly fold to follow suit.
 
-He steps off the circular platform and steers toward the metallic railing at the edge. Before he seats himself, however, the belated new-year lighting steals his gaze from hundreds of feet below. His jaw goes slack, his shoulders drop, and his pupils begin to drift outwards. Almost eight minutes pass before he shakes himself awake. *Not now*.
+He steps off the circular platform and steers toward the metallic railing at the edge. Before he seats himself, however, the belated new-year lighting steals his gaze from hundreds of feet below. His jaw goes slack, his shoulders drop, and his pupils begin to drift outwards. Almost eight minutes pass until he shakes himself awake. *Not now*.
 
 He hops to seat himself atop the railing, perching on the skyscraper like an eagle. His outerwear whips in the wind like wings, and his hair flutters like heavy feathers. He squints at the starless sky with a sour expression, every feature of his face scrunching to search for a dot of light; only black meets his eyes. Apricity embraces his form, though he speaks to it before reciprocating.
 
@@ -56,9 +56,9 @@ He hops to seat himself atop the railing, perching on the skyscraper like an eag
 
 He listens for a response, hands pocketed. Its zephyrs whistle back. His smile loses its teeth.
 
-“But why lose what you gave them, in exchange for artificial warmth?”
+“But why would they lose what you gave them, in exchange for artificial warmth?”
 
-The Apricity’s hands ruffle his hair, laughing with power that Veryn regards with a sneer. “The northerly winds aren’t toys,” he scolds. “And speak aloud, we’re alone up here.”
+The Apricity’s hands ruffle his hair, laughing with power that Veryn regards with a sneer. “The northerly winds aren’t toys,” he scolds. “And speak aloud. We’re alone up here.”
 
 Its voice cries out in the wilderness, “Don’t be so quick to mistake my humor for hubris, old friend.”
 
@@ -116,7 +116,7 @@ He snarls at the denizens of Manhattan. “Are we? *WE* are letting humanity tre
 
 The civil twilight dances in Veryn's eyes. Curtains close, and another act begins. A shift in the wind starts. This time, the sky watches the two directors. The first evening star—a star that isn’t a star—twinkles in the night sky. 
 
-“…Do you see that ‘star’ in the sky? How it sits on stage by its lonesome?” the voice indicates. 
+“…Do you see that ‘star’ in the sky? How it sits on stage by its lonesome?” the trailing voice indicates. 
 
 Veryn’s gaze travels up to the only dot of light populating the sky. “Yeah.”
 
@@ -168,12 +168,18 @@ Veryn’s body wobbles headlong. “You won’t catch me, will you?”
 
 Gravel gathers in the voice as it speaks with the joy of a grieving father; each consonant grows rougher with every sentence.
 
-“It’s time you learn to fly, and I’m not sure if I can help you like before, old friend. There is too much risk to go around.”
+“I think it’s time you learn to sail, without your sails, old friend. It’s hurting you to wear them in such a labyrinthine world.” 
+
+“I thought we talked about taking it slow? What will become of my navigation?\!”
+
+“I’m not sure if I can let you steer so carelessly any longer. There is too little time and too much risk to go around.”
 
 The man’s chest caves and shivers as he oscillates between concrete and air. A ringing sensation gores his ears with a pike. His hands flail and thrash about, as if he’s conducting an insubordinate orchestra. From his viewpoint, car lights, streetlights, and traffic lights melt into one amalgamation. 
 
 “I’m not sure this is the right idea..\!”
 
+“Of course it is\!”
+
 A singular gust of wind strikes Veryn’s stern. He staggers forward, diving into the cityscape.
 
-“Of course it is, just trust me\!”
+The Apricity peters out, though its voice imparts one last wisdom. “The pendulum must swing both ways, Veryn.”
