@@ -6,7 +6,7 @@ Most of the paparazzi that were hounding the Alchemist hover over the crash site
 
 As if the cameras could steal his soul, Veryn pulls himself out of the sidewalk’s dent and sways away without a word. The stampede of footsteps following him forces a sudden sprint from his wobbling legs, but the pursuing footsteps begin to chase.
 
-“This is ridiculo—” He slips on a stray soda can before his sentence can end, bowling him backward into the paparazzi-shaped pins. A push from one of the pins springs him back into sprinting, though his stamina loses ground with each wheeze. 
+“This is ridiculo—” He slips on a stray soda can before his sentence can end, bowling him backward into the paparazzi-shaped pins. A shove from the mob springs him back into sprinting, though his stamina loses ground with each wheeze. 
 
 A coarse hand holds Veryn’s right arm up as his legs give up. “You genuinely have to be one of the most unathletic beings I’ve ever seen.” He feels his feet float from the ground before his torso is hoisted over the back of another, adorned in all-green attire.
 
@@ -50,11 +50,11 @@ A crash from the entrance echoes throughout the mall’s atrium, smacking Daedal
 
 The man in green wheezes, lowering himself like a crane for Veryn’s dismount. “I think we lost them.”
 
-A network of warm, white hallways sprawls from their position, weaving around the shops and community spaces sitting on the other side of the cinder block walls. “These maintenance corridors can shelter us for the time being,” Veryn nods.
+A network of warm, white hallways sprawls from their position, weaving around the shops and community spaces sitting on the other side of the cinder block walls. Veryn’s head bobs about with soft eyes, the quiet fluorescence overhead replacing the snapping cameras. “These maintenance corridors shall shelter us for the time being.”
 
 “Just stop talking like that. It’s exhausting for the both of us.”
 
-“I will try, but it wouldn’t hurt you to augment your fluency in Aspen.”
+“I *will* try for your sake, but it wouldn’t hurt you to augment your fluency in Aspen.”
 
 “Nobody speaking it these days is gonna sound like you\!”
 
@@ -88,9 +88,9 @@ Sigiward sighs, picking himself up. “That is true.”
 
 Something in Sigiward’s left pocket buzzes through the drone of the rectangular ceiling lights before he can move. He pulls it—his cellular device—out to see a text message from a contact named “Momotaro.”
 
-> **Momotaro**: Try to be a little early later. It usually helps to see you before the show starts.
+>**Momotaro**: Try to be a little early later. It usually helps to see you before the show starts.
 >
-> **Sigiward**: I'll do my best bro. Stuck in a mall rn
+>**Sigiward**: I'll do my best bro. Stuck in a mall rn
 
 Veryn peeks at the screen which glares back at him and Sigiward, allowing his eyes to wander between the phone and the painted cinder blocks. “A good friend, I presume?”
 
@@ -106,6 +106,88 @@ Veryn sways his head back and forth with each syllable spoken by Sigiward. “Th
 
 “Perhaps we hold opposite biases. After all, you called them ‘humanity’ earlier, did you not?”
 
-“It’s way too early to get philosophical with some random guy. Let’s just get out of here.” Sigiward walks away from their spot and Veryn trails behind; the echo of each step dissolves in the expanse of the uncharted corridors.
+“It’s way too early to get philosophical with some random guy. Let’s just get out of here.” Sigiward walks away from their spot and Veryn trails behind; the echo of each step dissolves in the expanse of the uncharted corridors. “You don’t happen to specialize in knowledge or memories, do you? I already forgot how we got in here.”
 
-[TBC]
+“Yeah, it’s to the left of this juncture.”
+
+Veryn makes his way to the set of doors and pulls on the knob to no avail. He pulls again, even placing his foot on the bottom for more strength; his body flies backward into Sigiward as the whole handle is ripped off.
+
+“What’s a phrase you would use to describe our current situation?”
+
+“We’re fucked.”
+
+“That seems appropriate. I’ll be using that moving forward.”
+
+Sigiward throws a jab that rattles the door, then an explosive straight that would blow a hole through Veryn. A small dent forms in the steel, but his bruised flesh can’t finish the fight. “Are you at least the strong type? I’m kinda washed.”
+
+“No,” Veryn groans.
+
+“So what makes you so special?”
+
+“I would love to show you, but I’m powerless at the moment.”
+
+“What?”
+
+“It’s a long story.”
+
+“Don’t worry,” Sigiward scoffs. “We have lots of time for it.”
+
+Everywhere they look lives a novel branch—a timeline—for the children within them to swing from. Their bodies freeze at the nexus of these branches, mouths agape at the options fate has gifted them. Sigiward slaps himself awake and treads the path straight ahead of them; Veryn measures their surroundings for a few seconds longer until he returns to Sigiward’s side.
+
+Veryn glances at Sigiward’s stiff expression, whose gaze grips the invisible end of the hallway. “You work the world much quicker than others.”
+
+“Someone has to be sensible, even when nobody’s willing to.” His eyes flicker towards the electric stars, and his mouth opens as if to whisper a wish to them, but his visage retreats to the hallway. “Anyways, would your SOL give me a better hint to guess your getup?”
+
+“If I had one, of course it would.”
+
+“You don’t have one at all? I don’t think I’ve ever heard of that, unless I’m just stupid.”
+
+“Earth’s recent discovery of the concept of SOL compensates for your confusion, though I will clarify that none such being exists with my standing.”
+
+“So that’s what makes you special\!”
+
+“Absolutely not.”
+
+“But the fact that you can exist without one is a miracle, isn’t it?”
+
+“I will say it again: absolutely not.” Veryn brushes his hair aside, revealing a swelling red discoloration on the left side of his head.
+
+Sigiward flinches at the bloody sight, as if touching it with his gaze will disturb the wound. “Was that from the fall?”
+
+Veryn nods, massaging the redness with his hand. “I would’ve sustained the impact with my divine protection, but I was stripped of it a bit the moment I fell.”
+
+“So what is it, like, delayed damage or something?”
+
+“Your video game jargon sums up the mechanics quite nicely.”
+
+“How does that have anything to do with your missing SOL though?”
+
+Veryn’s voice whales against the doors keeping it captive, each beat fraying the threads that sew his lips shut. By the time the doors fly open, his voice carries itself with little energy to confess its truth. “It’s the only source of Wi-Fi for us players of this ***game***, and that protection I mentioned was my sole substitute for what it *would* be.”
+
+“It’s basically like your cheats caught up with you.”
+
+“Correct again. Your sharpness is something to be desired.”
+
+Sigiward waves the smell of the compliment away. “Nah, I just played too many shooting and racing games growing up. Wait, but how did you like… not die on the spot without anything?”
+
+“That, Sigiward, is a secret. I am due to die soon, however, if I can’t find my SOL.”
+
+“Oh right, don’t babies do that right after they’re born, or some—ooo, I see the problem.”
+
+“It’s an unfavorable position, but I can still win if I play my pieces perfectly.”
+
+A hollow chuckle creeps up from Sigiward’s chest. “Respectfully, I don’t think death plays fairly.”
+
+“Against dreamers it doesn’t, but I’m no dreamer.”
+
+“Then what are you?”
+
+Veryn’s mouth sits open as it waits for a valid thought to pass by; a deep exhale follows after what feels like an eternity of silence. “I don’t know, but my role as a dreamer is implausible.”
+
+“How can you be so sure of that then?”
+
+“I…”
+
+The drum of their steps is the only part playing as the melody of their conversation rests on Veryn’s tongue. His eyes drift apart, his vision stolen by the empty hallways, and he reawakens in his Headspace. People draped in words and phrases square-dance around a candle; he watches from afar, hidden behind the tree closest to them amidst the forest. When his curiosity carries him from his spot, a warm breeze knocks the candle, and a fire burgeons from the ground, engulfing each letter in its wrath. It scorches Veryn too, though he manages to escape to reality with about half of himself intact.
+
+“...despise dreaming.”
