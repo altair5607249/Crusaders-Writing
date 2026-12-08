@@ -8,9 +8,9 @@ As if the cameras could steal his soul, Veryn pulls himself out of the sidewalk�
 
 “This is ridiculo—” He slips on a stray soda can before his sentence can end, bowling him backward into the paparazzi-shaped pins. A shove from the mob springs him back into sprinting, though his stamina loses ground with each wheeze. 
 
-A coarse hand holds Veryn’s right arm up as his legs give up. “You genuinely have to be one of the most unathletic beings I’ve ever seen.” He feels his feet float from the ground before his torso is hoisted over the back of another, adorned in all-green attire.
+A coarse hand holds Veryn’s right arm up as his legs give up. “You genuinely have to be the most unathletic freak I’ve ever seen.” He feels his feet float from the ground before his torso is hoisted over the back of another, adorned in all-green attire.
 
-The mystery man tugs his porkpie hat down as he checks in with his passenger. “You ready?”
+“I’ve been itching for some chaos.” The mystery man tugs his porkpie hat down as he checks in with his passenger. “You ready?”
 
 Veryn’s face twists into what it should’ve from the fall. “I suppose?”
 
@@ -18,7 +18,7 @@ Veryn’s face twists into what it should’ve from the fall. “I suppose?”
 
 Daleth hums a sanguine tune to himself, every note sliding off his throat like they’re blessed with butter. He scribbles each note’s pitch into his red sketchbook, avoiding a written rhythm. *Gotta save that for later.*
 
-A patternless pour of beats gathers in his left ear the moment he finishes his thought. He closes his eyes and nods his head to the rhythm. *Jeez, I’m getting good at this music-making thing\!* As his eyes open, he sees a mob of vloggers and photographers on the other sidewalk bounding after a pair of men, one wearing the other like a backpack.
+A patternless pour of beats gathers in his left ear the moment he finishes his thought. He closes his eyes and nods his head to the rhythm. *Jeez, I’m getting good at this music-making thing\!* As his eyes open, he sees a mob of vloggers and photographers on the other sidewalk bounding after a double-decker man.
 
 *Wow, rough way to start the holidays for the gays—holy rhyme.* He high-fives himself before stuffing his sketchbook into his left pocket. *Wait, there was a jingle missing there… Did I forget my keys?*
 
@@ -26,7 +26,7 @@ A patternless pour of beats gathers in his left ear the moment he finishes his t
 
 Veryn swallows a surge of fluid from his stomach. “I may be prone to emesis if you accelerate again\!”
 
-The man growls over the groans of his passenger’s insides. “I will if you keep talking like a doctor\!”
+The steed growls over the groans of his passenger’s insides. “I will if you keep talking like a doctor\!”
 
 “Tch\!” Veryn fastens his arms around his steed, squinting ahead. “Take a right and run straight into the mall\!”
 
@@ -44,17 +44,35 @@ The suited giant scoffs, scooping the sweat from his forehead with his free hand
 
 Daedalus guides the finger off his face and to his university sweater. “If you’re implying I’m too young, that information is irrelevant. Objectively speaking, my ‘masstech’ education plus the years of engineering work surrounding it should suffice.” His meager hand motions to the paper bag in the man’s other hand. “It’s also worth mentioning that my liver works, unlike yours and your friends’—”
 
-A crash from the entrance echoes throughout the mall’s atrium, smacking Daedalus’ and the man’s lips shut. Daedalus steps toward the glass railing, hanging himself over it to catch the cause of the commotion. Two men followed by a horde of bipedal cameras slide across the marble floor. *Relentless creatures, those paparazzi.*
+A crash from the entrance echoes throughout the mall’s atrium, smacking Daedalus’ and the man’s lips shut. Daedalus steps toward the glass railing, hanging himself over it to catch the cause of the commotion. Two men, one wearing the other like a backpack, slide across the marble floor as a horde of bipedal cameras hunt them down. *Relentless creatures, those paparazzi.*
 
 ---
 
-The man in green wheezes, lowering himself like a crane for Veryn’s dismount. “I think we lost them.”
+The pair leaps up the neon-lit escalator into a crowd of college students. The green man taps one on the shoulder, remarking, “These predators of America’s profit-driven ecosystem make *us* feel small, but we shouldn’t stand for that, should we?”
+
+The student crushes their drink in hand with an audible squeeze, the others following suit before plunging into the mass of recording equipment. Veryn and the man salute the students before scurrying into the recesses of the second floor.
+
+The steed hurries inside the closest facility: a retro-themed arcade, packed with VR and AR machines, humanoid automata offering food and drinks to anyone—including fellow automata—that they pass by, and sugar-frenzied children that could power the entire mall by themselves. “Shouldn’t there be a door that leads to those backrooms?” 
+
+Veryn accepts a Shirley Temple from one of the walking robots with a raised brow, bowing over his whole torso to it after taking a sip. “Yes, I remember there being an access point behind the redemption counter. Also, would you care to tell me the name of this fine beverage?” 
+
+The steed side-eyes his passenger while walking them over to the prize area. “It’s a Shirley Temple.”
+
+“Magnificent. This fruity ale is the mark of true innovation.”
+
+“Seriously? You *have* to try a beer after this.”
+
+“If we have ample time after this, of course, though I don’t normally partake in such pastimes.”
+
+They hop the counter, devoid of any employees; they’re all busy sitting and laughing in one of the party rooms, joking about something Veryn and his steed can’t quite make out. Veryn opens the door with his free hand, and the two creep inside after peeking in.
+
+The man in green closes the door behind them with a kick and wheezes, lowering himself like a crane for Veryn’s dismount. “I think we’re good.”
 
 A network of warm, white hallways sprawls from their position, weaving around the shops and community spaces sitting on the other side of the cinder block walls. Veryn’s head bobs about with soft eyes, the quiet fluorescence overhead replacing the snapping cameras. “These maintenance corridors shall shelter us for the time being.”
 
 “Just stop talking like that. It’s exhausting for the both of us.”
 
-“I *will* try for your sake, but it wouldn’t hurt you to augment your fluency in Aspen.”
+“I *will* *try* for your sake, but it wouldn’t hurt you to augment your fluency in Aspen.”
 
 “Nobody speaking it these days is gonna sound like you\!”
 
@@ -64,7 +82,7 @@ The green man lifts his hat up and scratches his curly hair, dirt building in hi
 
 “Not exactly, but you have the correct idea.”
 
-The man sinks into the wall like it’s cotton and spills onto the floor. “Whatever, just tell me you’re important, so I can feel good about saving you.”
+The man sinks into the wall like it’s cotton and spills onto the floor. “Whatever, just tell me you’re important, so I can feel good about messing up my schedule for a stranger.”
 
 Veryn straightens his back against the wall, facing the tall, German puddle fallen at his feet. “Was satisfying your quota of kindness the only point of this?”
 
@@ -76,11 +94,11 @@ The man smirks as he tips his hat to the ancient aide. “Sigiward, not sir.”
 
 “Then, *Sigiward*, I am Veryn, and I am *far* above the Regalia’s authority and its Sovereigns’ watchful eyes.”
 
-“Woah, so the Sovereigns *are* real?”
+“So the Sovereigns *are* real?”
 
 “Of course, though they haven’t made their existence clear to Earth’s inhabitants yet.”
 
-Sigiward searches Veryn’s eyes for a trace of humor, but they remain fixed onto him. “Assuming you aren’t roleplaying or geeked, I gotta ask why you’d trust me with this knowledge.”
+Sigiward searches Veryn’s eyes for a trace of humor, but they remain fixed onto him. “Assuming you aren’t geeked, I gotta ask why you’d trust me with this knowledge.”
 
 “I see no harm in doing so. No one would believe you anyway.”
 
@@ -88,9 +106,9 @@ Sigiward sighs, picking himself up. “That is true.”
 
 Something in Sigiward’s left pocket buzzes through the drone of the rectangular ceiling lights before he can move. He pulls it—his cellular device—out to see a text message from a contact named “Momotaro.”
 
->**Momotaro**: Try to be a little early later. It usually helps to see you before the show starts.
+> **Momotaro**: Try to be a little early later. It usually helps to see you before the show starts.
 >
->**Sigiward**: I'll do my best bro. Stuck in a mall rn
+> **Sigiward**: I'll do my best bro. Stuck in a mall rn
 
 Veryn peeks at the screen which glares back at him and Sigiward, allowing his eyes to wander between the phone and the painted cinder blocks. “A good friend, I presume?”
 
@@ -109,6 +127,16 @@ Veryn sways his head back and forth with each syllable spoken by Sigiward. “Th
 “It’s way too early to get philosophical with some random guy. Let’s just get out of here.” Sigiward walks away from their spot and Veryn trails behind; the echo of each step dissolves in the expanse of the uncharted corridors. “You don’t happen to specialize in knowledge or memories, do you? I already forgot how we got in here.”
 
 “Yeah, it’s to the left of this juncture.”
+
+---
+
+Two employees, one in a blue uniform and the other in an orange variation of it, saunter to the counter. Their black leather shoes make a soft thud against the nylon carpet with each step, as if their souls are shackled to their night shift.
+
+“Watch, Nanabush.” The orange employee tests the door handle, laughing when it jiggles freely. “See, I knew it wasn’t locked\!”
+
+“Alright Topiltzin, now watch this.” The blue employee gestures to the door with both hands before smacking his workmate’s butt into tomorrow, only fixing the lock and pocketing the key afterwards.
+
+---
 
 Veryn makes his way to the set of doors and pulls on the knob to no avail. He pulls again, even placing his foot on the bottom for more strength; his body flies backward into Sigiward as the whole handle is ripped off.
 
@@ -170,9 +198,9 @@ Veryn’s voice whales against the doors keeping it captive, each beat fraying t
 
 Sigiward waves the smell of the compliment away. “Nah, I just played too many shooting and racing games growing up. Wait, but how did you like… not die on the spot without anything?”
 
-“That, Sigiward, is a secret. I am due to die soon, however, if I can’t find my SOL.”
+“That, Sigiward, is a secret. I am due to die soon, however, if I can’t find my SOL, as your delayed-damage interpretation implies.”
 
-“Oh right, don’t babies do that right after they’re born, or some—ooo, I see the problem.”
+“Don’t babies do that right after they’re born, or some—ooo, I see the problem.”
 
 “It’s an unfavorable position, but I can still win if I play my pieces perfectly.”
 
